@@ -1,0 +1,5 @@
+# The core dashboard runs on the Python standard library alone — no install
+# required.  These are OPTIONAL niceties:
+
+# praw       # cleaner official Reddit API client (the built-in OAuth path works without it)
+# requests   # only if you adapt the HTTP layer; stdlib urllib is used by default
